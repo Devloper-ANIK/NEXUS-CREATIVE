@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /NEXUS-CREATIVE/confirmation.html
+Sitemap: https://Devloper-ANIK.github.io/NEXUS-CREATIVE/sitemap.xml
