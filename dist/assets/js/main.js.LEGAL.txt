@@ -1,0 +1,101 @@
+Bundled license information:
+
+lucide/dist/esm/createElement.js:
+lucide/dist/esm/replaceElement.js:
+lucide/dist/esm/defaultAttributes.js:
+lucide/dist/esm/icons/armchair.js:
+lucide/dist/esm/icons/box.js:
+lucide/dist/esm/icons/chart-no-axes-combined.js:
+lucide/dist/esm/icons/check.js:
+lucide/dist/esm/icons/chevron-down.js:
+lucide/dist/esm/icons/chevron-left.js:
+lucide/dist/esm/icons/chevron-right.js:
+lucide/dist/esm/icons/chevron-up.js:
+lucide/dist/esm/icons/clapperboard.js:
+lucide/dist/esm/icons/image.js:
+lucide/dist/esm/icons/layers.js:
+lucide/dist/esm/icons/maximize.js:
+lucide/dist/esm/icons/menu.js:
+lucide/dist/esm/icons/monitor.js:
+lucide/dist/esm/icons/pen-tool.js:
+lucide/dist/esm/icons/plus.js:
+lucide/dist/esm/icons/sparkles.js:
+lucide/dist/esm/icons/x.js:
+lucide/dist/esm/icons/zoom-in.js:
+lucide/dist/esm/lucide.js:
+  /**
+   * @license lucide v0.468.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+gsap/utils/matrix.js:
+  /*!
+   * matrix 3.15.1
+   * https://gsap.com
+   *
+   * Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/Flip.js:
+  /*!
+   * Flip 3.15.1
+   * https://gsap.com
+   *
+   * @license Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/gsap-core.js:
+  /*!
+   * GSAP 3.15.1
+   * https://gsap.com
+   *
+   * @license Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/CSSPlugin.js:
+  /*!
+   * CSSPlugin 3.15.1
+   * https://gsap.com
+   *
+   * Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/Observer.js:
+  /*!
+   * Observer 3.15.1
+   * https://gsap.com
+   *
+   * @license Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/ScrollTrigger.js:
+  /*!
+   * ScrollTrigger 3.15.1
+   * https://gsap.com
+   *
+   * @license Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/SplitText.js:
+  /*!
+   * SplitText 3.15.1
+   * https://gsap.com
+   *
+   * @license Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle
+  */

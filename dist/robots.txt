@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /confirmation.html
+Sitemap: https://nexus-creative-premium-2026.dimpledmarigold2.chatgpt.site/sitemap.xml
